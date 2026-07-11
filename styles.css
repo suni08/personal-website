@@ -330,6 +330,26 @@ dd {
   font-weight: 800;
 }
 
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.product-card {
+  min-height: 220px;
+  padding: 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.product-card p:not(.project-kicker) {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
 .split {
   display: grid;
   grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
@@ -427,6 +447,10 @@ dd {
     grid-template-columns: 1fr;
   }
 
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .hero {
     min-height: auto;
     padding-top: 36px;
@@ -458,5 +482,9 @@ dd {
 
   .button {
     width: 100%;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
   }
 }
