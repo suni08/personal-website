@@ -186,17 +186,16 @@ h3 {
   box-shadow: var(--shadow);
 }
 
-.avatar {
-  width: 88px;
+.profile-photo {
+  width: 132px;
   aspect-ratio: 1;
-  display: grid;
-  place-items: center;
-  margin-bottom: 20px;
-  background: var(--ink);
-  color: #f8c35b;
+  display: block;
+  margin-bottom: 22px;
+  object-fit: cover;
+  object-position: center;
   border-radius: 50%;
-  font-size: 1.65rem;
-  font-weight: 800;
+  border: 3px solid #f8c35b;
+  box-shadow: 0 10px 24px rgba(18, 32, 38, 0.16);
 }
 
 dl {
