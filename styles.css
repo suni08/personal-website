@@ -355,6 +355,31 @@ dd {
   font-weight: 700;
 }
 
+.expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.expertise-grid article {
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.expertise-grid h3 {
+  margin-bottom: 8px;
+  color: var(--accent-dark);
+}
+
+.expertise-grid p {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
 .contact {
   display: flex;
   align-items: center;
@@ -397,7 +422,8 @@ dd {
   .split,
   .project-grid,
   .highlights,
-  .timeline-item {
+  .timeline-item,
+  .expertise-grid {
     grid-template-columns: 1fr;
   }
 
